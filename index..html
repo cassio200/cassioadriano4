@@ -1,0 +1,71 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Portfólio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- MENU FIXO -->
+  <nav>
+    <ul>
+      <li><a href="#sobre">Sobre mim</a></li>
+      <li><a href="#formacao">Formação</a></li>
+      <li><a href="#portfolio">Portfólio</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Bem-vindo ao meu Portfólio!</h1>
+  </header>
+
+  <!-- SOBRE MIM -->
+  <main>
+    <section id="sobre">
+      <h2>Sobre mim</h2>
+      <p>Olá! Meu nome é Cássio e estou aprendendo mais programação e design.</p>
+      <p>Meus hobbies: visitar cafeterias, conhecer lugares novos, jogar videogame e assistir seriados.</p>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao">
+      <h2>Formação Acadêmica</h2>
+      <ul>
+        <li>Processos Gerenciais - Unilasalle</li>
+        <li>Inglês Intermediário</li>
+      </ul>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio">
+      <h2>Meus Projetos</h2>
+      <p>Aqui esta um software que desenvolvi para o trabalho:</p>
+      <ul>
+        <li><a href="http://127.0.0.1:5500/curso/link.html" target="_blank">Meu Projeto</a></li>
+        <img src="boleto1.png">
+        <img src="boleto2.png">
+      </ul>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h2>Entre em Contato</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" placeholder="Escreva sua mensagem" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
